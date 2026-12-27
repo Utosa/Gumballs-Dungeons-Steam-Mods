@@ -10,7 +10,7 @@
 
 1. 退出游戏，备份存档。下载发布页里的 **`Gumballs_Loader-v0.7.0.zip`**，别选 Source code。用 PowerShell 的 `Get-FileHash .\Gumballs_Loader-v0.7.0.zip` 可与同页的 `.sha256` 核对。
 2. 解压，把整个 `Gumballs_Loader` 文件夹放在 `slime.exe` 旁。已有同名文件夹就先移走备份，别混装。
-3. 登录 Steam，打开 `Gumballs_Loader\Loader.exe`，勾选 A，点「仅检查」。通过后点「保存并直启游戏」。无需改 Steam 启动选项，也不用再点一次库里的「开始」。
+3. 登录 Steam，打开 `Gumballs_Loader\Loader.exe`，勾选 A，直接点「保存并直启游戏」。启动前会自动检查。**「仅检查」是可选项**，想先看检查结果、暂时不启动游戏时再点。无需改 Steam 启动选项，也不用再点一次库里的「开始」。
 4. 进迷宫，打开 **齿轮 → 系统设置 → 自动换装设置**。新装时三个场景都关着。选想用的场景，添加装备、拖动排序，勾上「启用」。
 
 ## 怎么配
