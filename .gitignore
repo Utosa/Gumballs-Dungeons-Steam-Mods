@@ -1,0 +1,9 @@
+/Loader.exe
+/modules.sha256
+/logs/
+/selection.txt
+/config/
+/import-copy/*
+!/import-copy/说明.txt
+*.zip
+*.pdb
